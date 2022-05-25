@@ -1,7 +1,7 @@
 # Search Maps
 Searches the CTM Repository for maps that best match the given query.
 
-### URL
+### URL Format
 **`GET`** `/search/maps?q={query}{&page,per_page,strict}`
 
 ### Request Form Data
@@ -47,7 +47,7 @@ Searches the CTM Repository for maps that best match the given query.
 # Get Map by ID
 This request provides additional map data which is unavailable when querying multiple maps.
 
-### URL
+### URL Format
 **`GET`** `/map/{id}`
 
 ### Request Form Data
